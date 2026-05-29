@@ -45,20 +45,16 @@
 ### GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Anuragh33&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anuragh33&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anuragh33&theme=tokyonight" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anuragh33&theme=tokyonight" height="165" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anuragh33&theme=tokyonight" />
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Anuragh33&theme=tokyonight&hide_border=true" height="165" />
-</div>
-
----
-
-### Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Anuragh33&theme=tokyonight&no-frame=true&row=1&column=7" />
 </div>
 
 ---
