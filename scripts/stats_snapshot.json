@@ -1,44 +1,33 @@
 {
-  "updated_at": "DEC 17, 2026",
-  "total_contributions": 779,
+  "updated_at": "Dec 17, 2026",
+  "total_contributions": 780,
   "total_repos": 69,
   "public_repos": 56,
-  "active_days": 67,
   "longest_streak": 12,
-  "longest_streak_end": "2026-06-11",
-  "current_streak": 3,
-  "peak_day": 103,
-  "peak_date": "2026-04-11",
   "top_langs": [
     {
       "name": "TypeScript",
-      "pct": 58.1,
-      "color": "#3178c6"
+      "pct": 58.0
     },
     {
       "name": "JavaScript",
-      "pct": 15.6,
-      "color": "#f1e05a"
+      "pct": 15.6
     },
     {
       "name": "Python",
-      "pct": 10.4,
-      "color": "#3572A5"
+      "pct": 10.5
     },
     {
       "name": "Go",
-      "pct": 6.7,
-      "color": "#00ADD8"
+      "pct": 6.7
     },
     {
       "name": "Rust",
-      "pct": 6.0,
-      "color": "#dea584"
+      "pct": 6.0
     },
     {
       "name": "Swift",
-      "pct": 3.2,
-      "color": "#F05138"
+      "pct": 3.2
     }
   ],
   "weeks": [
@@ -1989,8 +1978,13 @@
       },
       {
         "date": "2026-12-17",
-        "count": 5,
+        "count": 6,
         "level": 1
+      },
+      {
+        "date": "2026-12-18",
+        "count": 0,
+        "level": 0
       }
     ]
   ]

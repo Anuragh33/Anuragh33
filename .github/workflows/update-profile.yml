@@ -1,4 +1,4 @@
-name: Refresh GitHub Profile Telemetry
+name: Refresh GitHub Profile Activity
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  update-telemetry:
+  update-activity:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -20,20 +20,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerate Cyanotype telemetry plates
+      - name: Regenerate profile SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
-        run: python3 scripts/generate_assets.py --telemetry-only
+        run: python3 scripts/generate_assets.py
 
-      - name: Commit updated telemetry
+      - name: Commit updated visuals
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/plate-header-*.svg assets/fig07-survey-*.svg assets/fig08-telemetry-*.svg scripts/stats_snapshot.json
+          git add assets/banner-*.svg assets/activity-*.svg scripts/stats_snapshot.json
           if git diff --cached --quiet; then
-            echo "No telemetry changes to commit."
+            echo "No activity changes to commit."
           else
-            git commit -m "chore: refresh live GitHub telemetry"
+            git commit -m "chore: refresh GitHub activity visuals"
             git push
           fi
