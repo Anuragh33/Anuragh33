@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="42" viewBox="0 0 208 42" fill="none" role="img" aria-label="LinkedIn">
+  <rect x="0.5" y="0.5" width="207" height="41" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="9" y="9" width="24" height="24" rx="7" fill="#0ea5e9" fill-opacity="0.16"/>
+  <text x="21" y="25" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#0ea5e9">in</text>
+  <text x="42" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">LinkedIn</text>
+  <text x="42" y="32.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748b">/in/anur3</text>
+  <text x="190" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0ea5e9">↗</text>
+</svg>

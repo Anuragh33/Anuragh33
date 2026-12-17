@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="244" viewBox="0 0 430 244" fill="none" role="img" aria-label="NotchHub — Native macOS Dynamic Island hub in your MacBook notch.">
+  <defs>
+    <radialGradient id="g-notchhub" cx="75%" cy="18%" r="72%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#090d14" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-notchhub">
+      <rect x="0.5" y="0.5" width="429" height="243" rx="16"/>
+    </clipPath>
+    <clipPath id="stage-clip-notchhub">
+      <rect x="10" y="10" width="410" height="106" rx="11"/>
+    </clipPath>
+  </defs>
+  <style>
+    
+  </style>
+  <g clip-path="url(#clip-notchhub)">
+    <rect x="0.5" y="0.5" width="429" height="243" rx="16" fill="#111621"/>
+
+    <!-- Visual Product Stage -->
+    <g clip-path="url(#stage-clip-notchhub)">
+      <rect x="10" y="10" width="410" height="106" rx="11" fill="#090d14"/>
+      <rect x="10" y="10" width="410" height="106" rx="11" fill="url(#g-notchhub)"/>
+      
+      <!-- MacBook top bezel bar -->
+      <rect x="10" y="10" width="410" height="16" fill="#020617"/>
+      <!-- Expanded Dynamic Island -->
+      <path d="M 68 10 L 362 10 L 362 78 C 362 92 350 102 336 102 L 94 102 C 80 102 68 92 68 78 Z" fill="#030712" stroke="#334155" stroke-width="1.2"/>
+      <!-- Camera pill cutout -->
+      <circle cx="215" cy="21" r="4" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+      <circle cx="215" cy="21" r="1.5" fill="#38bdf8"/>
+      <!-- Left widget: AI Quotas -->
+      <text x="86" y="45" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" fill="#94a3b8">AI QUOTAS</text>
+      <text x="86" y="61" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#e2e8f0">Claude</text>
+      <rect x="124" y="54" width="52" height="6" rx="3" fill="#1e293b"/>
+      <rect x="124" y="54" width="41" height="6" rx="3" fill="#8b5cf6"/>
+      <text x="86" y="79" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#e2e8f0">Codex</text>
+      <rect x="124" y="72" width="52" height="6" rx="3" fill="#1e293b"/>
+      <rect x="124" y="72" width="46" height="6" rx="3" fill="#22d3ee"/>
+      <!-- Center divider -->
+      <line x1="194" y1="36" x2="194" y2="88" stroke="#1e293b" stroke-width="1"/>
+      <!-- Center widget: Pomodoro Ring -->
+      <circle cx="234" cy="63" r="20" stroke="#1e293b" stroke-width="4"/>
+      <circle cx="234" cy="63" r="20" stroke="#f59e0b" stroke-width="4" stroke-dasharray="92 126" stroke-linecap="round" transform="rotate(-90 234 63)"/>
+      <text x="234" y="66" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#fef3c7">24:10</text>
+      <!-- Right divider -->
+      <line x1="274" y1="36" x2="274" y2="88" stroke="#1e293b" stroke-width="1"/>
+      <!-- Right widget: Drop Shelf -->
+      <rect x="288" y="40" width="58" height="46" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-dasharray="3 2" stroke-width="1"/>
+      <text x="317" y="61" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#38bdf8">⇣</text>
+      <text x="317" y="75" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.5" fill="#94a3b8">DROP SHELF</text>
+    
+    </g>
+    <rect x="10.5" y="10.5" width="409" height="105" rx="11" stroke="#f59e0b" stroke-opacity="0.28" stroke-width="1"/>
+
+    <!-- Card Editorial Body -->
+    <text x="20" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="-0.3" fill="#f1f5f9">NotchHub</text>
+
+    <!-- Status Pill -->
+    <rect x="328.1" y="127" width="81.9" height="21" rx="10.5" fill="#f59e0b" fill-opacity="0.18" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="369.1" y="140.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#f8fafc">v1.5.2 DMG ↗</text>
+
+    <!-- Description -->
+    <text x="20" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Native macOS Dynamic Island hub in your MacBook notch.</text>
+    <text x="20" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Live AI subscription quotas, Pomodoro timer &amp; drop shelf.</text>
+
+    <!-- Tech Stack Chips -->
+    <rect x="20.0" y="206.0" width="56.6" height="22.0" rx="6" fill="#1a2234" stroke="#2b3750" stroke-width="1"/><text x="48.3" y="220.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="500" fill="#cbd5e1">Swift 6</text>
+  <rect x="82.6" y="206.0" width="56.6" height="22.0" rx="6" fill="#1a2234" stroke="#2b3750" stroke-width="1"/><text x="110.9" y="220.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="500" fill="#cbd5e1">SwiftUI</text>
+  <rect x="145.2" y="206.0" width="50.8" height="22.0" rx="6" fill="#1a2234" stroke="#2b3750" stroke-width="1"/><text x="170.6" y="220.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="500" fill="#cbd5e1">AppKit</text>
+  <rect x="202.0" y="206.0" width="68.2" height="22.0" rx="6" fill="#1a2234" stroke="#2b3750" stroke-width="1"/><text x="236.1" y="220.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="500" fill="#cbd5e1">macOS 15+</text>
+  </g>
+  <rect x="0.5" y="0.5" width="429" height="243" rx="16" stroke="#242f42" stroke-width="1"/>
+</svg>

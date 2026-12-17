@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="58" viewBox="0 0 880 58" fill="none" role="img" aria-label="Off the clock: gaming or out on a bike">
+  <defs>
+    <linearGradient id="foot-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#7c3aed" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#0891b2" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="57" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="24" y="1" width="832" height="1.5" fill="url(#foot-line)"/>
+  <text x="440" y="33.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569">Off the clock: gaming or out on a bike  ·  anuragh.fyi  ·  @Anuragh33</text>
+</svg>

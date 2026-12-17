@@ -1,68 +1,61 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=100&lines=Hey%2C+I'm+Anuragh+%F0%9F%91%8B;Building+AI+apps+that+live+on+your+desktop" alt="Typing SVG" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=TypeScript+%7C+Rust+%7C+Next.js;AI-native+tools+for+your+everyday+workflow;The+compiler+never+sleeps" alt="Typing SVG" />
-</div>
+<p align="center">
+  <a href="https://anuragh.fyi">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Anuragh Ragidimilli — Full-Stack AI & Local-First Desktop Engineer" src="./assets/hero-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://anuragh.fyi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img alt="Portfolio — anuragh.fyi" src="./assets/btn-portfolio-dark.svg" width="23.6%" /></picture></a>&nbsp;<a href="https://www.linkedin.com/in/anur3"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img alt="LinkedIn — /in/anur3" src="./assets/btn-linkedin-dark.svg" width="23.6%" /></picture></a>&nbsp;<a href="mailto:anuraghragidimilli@icloud.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email Anuragh" src="./assets/btn-email-dark.svg" width="23.6%" /></picture></a>&nbsp;<a href="https://github.com/Anuragh33?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repos-light.svg" /><img alt="All GitHub Repositories" src="./assets/btn-repos-dark.svg" width="23.6%" /></picture></a>
+</p>
 
-<div align="center">
-  <a href="https://github.com/Anuragh33"><img src="https://img.shields.io/github/followers/Anuragh33?label=followers&style=for-the-badge&color=7C3AED&labelColor=1a1a2e" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Anuragh33&style=for-the-badge&color=7C3AED&label=profile+views" />
-  <a href="https://anuragh.fyi"><img src="https://img.shields.io/badge/anuragh.fyi-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-</div>
+### Shipped Products
 
----
+<p align="center">
+  <a href="https://vani-site.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-vani-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-vani-light.svg" /><img alt="Vani — 100% offline voice dictation for macOS and Windows" src="./assets/card-vani-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/Anuragh33/NotchHub"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-notchhub-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-notchhub-light.svg" /><img alt="NotchHub — Native macOS Dynamic Island notch utility" src="./assets/card-notchhub-dark.svg" width="49%" /></picture></a>
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://anuragh33.github.io/SHORTLY/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-shortly-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-shortly-light.svg" /><img alt="SHORTLY — On-device AI video shorts studio for macOS" src="./assets/card-shortly-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://neuralterm.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-neuralterm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-neuralterm-light.svg" /><img alt="NeuralTerm — AI-native desktop terminal multiplexer" src="./assets/card-neuralterm-dark.svg" width="49%" /></picture></a>
+</p>
 
-| Project | Description |
-|---------|-------------|
-| **Oliver** | AI overlay for macOS meetings -- surfaces answers in real time |
-| **Vani** | Desktop dictation app, local + cloud model modes |
-| **Work Search** | AI job aggregator across 20+ sources |
+<p align="center">
+  <a href="https://pointersense-site.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pointersense-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-pointersense-light.svg" /><img alt="PointerSense — Instant AI screen explanation pill for macOS" src="./assets/card-pointersense-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://oliver-site-psi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-oliver-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-oliver-light.svg" /><img alt="Oliver — Invisible AI overlay for macOS meetings" src="./assets/card-oliver-dark.svg" width="49%" /></picture></a>
+</p>
 
-</div>
+<p align="center">
+  <sub>Also built: <a href="https://worksearch-deck.vercel.app"><strong>WorkSearch</strong></a> (AI job aggregator) · <a href="https://github.com/Anuragh33/job-search-mcp"><strong>job-search-mcp</strong></a> (Claude MCP server) · <a href="https://github.com/Anuragh33/lexiq"><strong>LexIQ</strong></a> (Legal AI) · <a href="https://anuragh.fyi"><strong>Full case studies on anuragh.fyi ↗</strong></a></sub>
+</p>
 
----
+### Engineering Stack
 
-### Tech Stack
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Engineering Stack — Native & Desktop, Full-Stack Web, AI Systems & Agents" src="./assets/stack-dark.svg" width="100%" />
+  </picture>
+</p>
 
-<div align="center">
+### Live Telemetry
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=electron&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+    <img alt="Live GitHub Telemetry for Anuragh33" src="./assets/telemetry-dark.svg" width="100%" />
+  </picture>
+</p>
 
-</div>
-
----
-
-### GitHub Stats
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anuragh33&theme=tokyonight" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anuragh33&theme=tokyonight" height="165" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anuragh33&theme=tokyonight" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Anuragh33&theme=tokyonight&hide_border=true" height="165" />
-</div>
-
----
-
-### Activity
-
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Anuragh33&theme=tokyo-night&hide_border=true)](https://github.com/Anuragh33)
-
----
-
-<div align="center"><i>Off the clock: gaming or out on a bike.</i></div>
+<p align="center">
+  <a href="https://anuragh.fyi">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+      <img alt="Off the clock: gaming or out on a bike — anuragh.fyi" src="./assets/footer-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>

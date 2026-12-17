@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="272" viewBox="0 0 880 272" fill="none" role="img" aria-label="Anuragh Ragidimilli — Full-Stack AI and Local-First Desktop Engineer">
+  <defs>
+    <linearGradient id="hero-title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="55%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="glow-left" cx="15%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-right" cx="84%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#1e293b" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="stage-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.4"/>
+    </linearGradient>
+    <clipPath id="hero-clip">
+      <rect x="0.5" y="0.5" width="879" height="271" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+    @keyframes eqWave {
+      0%, 100% { transform: scaleY(0.45); opacity: 0.72; }
+      50% { transform: scaleY(1.08); opacity: 1; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; transform-origin: 43px 38px; }
+    .eq-bar { animation: eqWave 1.6s ease-in-out infinite; }
+    .cursor { animation: blinkCursor 1.1s steps(1) infinite; }
+    .float-slow { animation: floatSlow 4.5s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#hero-clip)">
+    <rect x="0.5" y="0.5" width="879" height="271" rx="18" fill="#111621"/>
+    <rect x="0" y="0" width="880" height="272" fill="url(#dot-grid)"/>
+    <rect x="0" y="0" width="880" height="272" fill="url(#glow-left)"/>
+    <rect x="0" y="0" width="880" height="272" fill="url(#glow-right)"/>
+
+    <!-- Top status badge -->
+    <rect x="30" y="25" width="276" height="26" rx="13" fill="#1a2234" stroke="#2b3750" stroke-width="1"/>
+    <circle cx="43" cy="38" r="4" fill="#10b981" class="pulse-dot"/>
+    <text x="55" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.5" fill="#cbd5e1">OPEN TO AI PRODUCT ENGINEERING</text>
+
+    <!-- Main Identity -->
+    <text x="30" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8" fill="#f1f5f9">Anuragh Ragidimilli</text>
+    <text x="30" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="url(#hero-title-grad)">Full-Stack AI &amp; Local-First Desktop Engineer</text>
+
+    <!-- Value Prop -->
+    <text x="30" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94a3b8">4+ yrs enterprise AI (LangGraph · RAG · Next.js) — 47% workflow reduction</text>
+    <text x="30" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94a3b8">Building zero-cloud macOS &amp; desktop apps with Swift 6, Rust, Tauri &amp; AI</text>
+
+    <!-- Bottom Highlight Pills -->
+    <g transform="translate(30, 206)">
+      <rect x="0" y="0" width="166" height="36" rx="10" fill="#0c111b" stroke="#242f42" stroke-width="1"/>
+      <text x="14" y="15" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748b">YEARLY ACTIVITY</text>
+      <text x="14" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f1f5f9">778 contributions</text>
+
+      <rect x="176" y="0" width="146" height="36" rx="10" fill="#0c111b" stroke="#242f42" stroke-width="1"/>
+      <text x="190" y="15" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748b">SHIPPED SOLO</text>
+      <text x="190" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f1f5f9">9+ AI products</text>
+
+      <rect x="332" y="0" width="128" height="36" rx="10" fill="#0c111b" stroke="#242f42" stroke-width="1"/>
+      <text x="346" y="15" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748b">REPOSITORIES</text>
+      <text x="346" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f1f5f9">69 repos</text>
+    </g>
+
+    <!-- Right Visual Centerpiece: Stylized macOS Local-First AI Workspace -->
+    <g class="float-slow">
+      <!-- Outer desktop glass frame -->
+      <rect x="524" y="24" width="326" height="224" rx="16" fill="#090d14" stroke="url(#stage-border)" stroke-width="1.2"/>
+      <!-- Top menu bar + NotchHub Dynamic Island -->
+      <rect x="525" y="25" width="324" height="26" rx="15" fill="#0d1320"/>
+      <circle cx="542" cy="38" r="3.5" fill="#ef4444" opacity="0.85"/>
+      <circle cx="554" cy="38" r="3.5" fill="#f59e0b" opacity="0.85"/>
+      <circle cx="566" cy="38" r="3.5" fill="#10b981" opacity="0.85"/>
+      <!-- Dynamic Island pill -->
+      <rect x="628" y="30" width="118" height="17" rx="8.5" fill="#020617" stroke="#26334a" stroke-width="1"/>
+      <circle cx="640" cy="38.5" r="3" fill="#22d3ee"/>
+      <text x="649" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#e2e8f0">NotchHub · 24:10</text>
+      <circle cx="736" cy="38.5" r="2.2" fill="#10b981"/>
+      <text x="808" y="41.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#64748b">macOS</text>
+
+      <!-- Card 1: Vani Live Waveform Widget -->
+      <rect x="542" y="64" width="290" height="86" rx="12" fill="#111827" stroke="#243047" stroke-width="1"/>
+      <text x="556" y="83" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#c4b5fd">VANI · ON-DEVICE VOICE</text>
+      <rect x="752" y="72" width="68" height="16" rx="8" fill="#1e1b4b" stroke="#6d28d9" stroke-width="0.8"/>
+      <text x="786" y="83" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="600" fill="#a78bfa">OFFLINE</text>
+      <rect x="562" y="117.0" width="4.5" height="10" rx="2.25" fill="#a78bfa" class="eq-bar" style="transform-origin: 564.25px 122px; animation-delay: 0.0s;"/>
+    <rect x="571" y="113.0" width="4.5" height="18" rx="2.25" fill="#22d3ee" class="eq-bar" style="transform-origin: 573.25px 122px; animation-delay: 0.09s;"/>
+    <rect x="580" y="108.0" width="4.5" height="28" rx="2.25" fill="#a78bfa" class="eq-bar" style="transform-origin: 582.25px 122px; animation-delay: 0.18s;"/>
+    <rect x="589" y="114.0" width="4.5" height="16" rx="2.25" fill="#22d3ee" class="eq-bar" style="transform-origin: 591.25px 122px; animation-delay: 0.27s;"/>
+    <rect x="598" y="105.0" width="4.5" height="34" rx="2.25" fill="#a78bfa" class="eq-bar" style="transform-origin: 600.25px 122px; animation-delay: 0.36s;"/>
+    <rect x="607" y="111.0" width="4.5" height="22" rx="2.25" fill="#22d3ee" class="eq-bar" style="transform-origin: 609.25px 122px; animation-delay: 0.45s;"/>
+    <rect x="616" y="107.0" width="4.5" height="30" rx="2.25" fill="#a78bfa" class="eq-bar" style="transform-origin: 618.25px 122px; animation-delay: 0.54s;"/>
+    <rect x="625" y="115.0" width="4.5" height="14" rx="2.25" fill="#22d3ee" class="eq-bar" style="transform-origin: 627.25px 122px; animation-delay: 0.63s;"/>
+    <rect x="634" y="109.0" width="4.5" height="26" rx="2.25" fill="#a78bfa" class="eq-bar" style="transform-origin: 636.25px 122px; animation-delay: 0.72s;"/>
+    <rect x="643" y="104.0" width="4.5" height="36" rx="2.25" fill="#22d3ee" class="eq-bar" style="transform-origin: 645.25px 122px; animation-delay: 0.81s;"/>
+    <rect x="652" y="112.0" width="4.5" height="20" rx="2.25" fill="#a78bfa" class="eq-bar" style="transform-origin: 654.25px 122px; animation-delay: 0.9s;"/>
+    <rect x="661" y="115.0" width="4.5" height="14" rx="2.25" fill="#22d3ee" class="eq-bar" style="transform-origin: 663.25px 122px; animation-delay: 0.99s;"/>
+    <rect x="670" y="110.0" width="4.5" height="24" rx="2.25" fill="#a78bfa" class="eq-bar" style="transform-origin: 672.25px 122px; animation-delay: 1.08s;"/>
+    <rect x="679" y="116.0" width="4.5" height="12" rx="2.25" fill="#22d3ee" class="eq-bar" style="transform-origin: 681.25px 122px; animation-delay: 1.17s;"/>
+      <text x="706" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#e2e8f0">Whisper Metal</text>
+      <text x="706" y="132" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#64748b">Parakeet ONNX</text>
+
+      <!-- Card 2: NeuralTerm / Local AI Split Pane -->
+      <rect x="542" y="160" width="184" height="74" rx="11" fill="#0b1220" stroke="#1e293b" stroke-width="1"/>
+      <text x="554" y="177" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#22d3ee">$ neuralterm --pty rust</text>
+      <text x="554" y="193" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#94a3b8">▸ claude-session: ready</text>
+      <text x="554" y="208" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#10b981">✓ 0 cloud latency</text>
+      <rect x="554" y="216" width="6" height="9" rx="1" fill="#8b5cf6" class="cursor"/>
+
+      <!-- Card 3: Local LLM / Swift 6 mini-tile -->
+      <rect x="734" y="160" width="98" height="74" rx="11" fill="#111827" stroke="#243047" stroke-width="1"/>
+      <text x="746" y="178" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#94a3b8">STACK</text>
+      <text x="746" y="196" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#f8fafc">Swift 6</text>
+      <text x="746" y="210" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#fb923c">Rust</text>
+      <text x="746" y="224" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#38bdf8">Next.js</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="271" rx="18" stroke="#242f42" stroke-width="1"/>
+</svg>
