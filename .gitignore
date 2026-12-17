@@ -1,0 +1,8 @@
+# Impeccable runtime artifacts (commit PRODUCT.md, DESIGN.md, .impeccable/config.json, .impeccable/surfaces/, .impeccable/design.json)
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/build/
+.impeccable/config.local.json
+.DS_Store
+__pycache__/

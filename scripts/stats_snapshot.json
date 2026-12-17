@@ -1,26 +1,28 @@
 {
-  "updated_at": "Dec 17, 2026",
-  "total_contributions": 778,
+  "updated_at": "DEC 17, 2026",
+  "total_contributions": 779,
   "total_repos": 69,
   "public_repos": 56,
   "active_days": 67,
   "longest_streak": 12,
+  "longest_streak_end": "2026-06-11",
   "current_streak": 3,
   "peak_day": 103,
+  "peak_date": "2026-04-11",
   "top_langs": [
     {
       "name": "TypeScript",
-      "pct": 58.5,
+      "pct": 58.1,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "pct": 15.7,
+      "pct": 15.6,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
-      "pct": 9.9,
+      "pct": 10.4,
       "color": "#3572A5"
     },
     {
@@ -1987,7 +1989,7 @@
       },
       {
         "date": "2026-12-17",
-        "count": 4,
+        "count": 5,
         "level": 1
       }
     ]

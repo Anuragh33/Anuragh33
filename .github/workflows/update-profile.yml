@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerate telemetry SVGs
+      - name: Regenerate Cyanotype telemetry plates
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/hero-*.svg assets/telemetry-*.svg scripts/stats_snapshot.json
+          git add assets/plate-header-*.svg assets/fig07-survey-*.svg assets/fig08-telemetry-*.svg scripts/stats_snapshot.json
           if git diff --cached --quiet; then
             echo "No telemetry changes to commit."
           else

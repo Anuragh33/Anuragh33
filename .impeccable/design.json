@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T09:46:00Z",
+  "title": "Design System: Anuragh33 GitHub Profile",
+  "extensions": {
+    "colorMeta": {
+      "prussian-ground": {
+        "role": "neutral",
+        "displayName": "Prussian Cyanotype Ground",
+        "canonical": "#0a2440",
+        "tonalRamp": ["#04101f", "#081d34", "#0a2440", "#0f3154", "#153d66", "#216da8", "#60a5dc", "#edf4fb"]
+      },
+      "drafting-cyan": {
+        "role": "primary",
+        "displayName": "Drafting Cyan",
+        "canonical": "#67e8f9",
+        "tonalRamp": ["#083344", "#0c4a6e", "#035982", "#0284c7", "#22d3ee", "#67e8f9", "#a5f3fc", "#ecfeff"]
+      },
+      "signal-amber": {
+        "role": "secondary",
+        "displayName": "Signal Amber",
+        "canonical": "#f59e0b",
+        "tonalRamp": ["#422906", "#78350f", "#8a3c06", "#b45309", "#d97706", "#f59e0b", "#fcd34d", "#fef3c7"]
+      },
+      "vellum-ground": {
+        "role": "neutral",
+        "displayName": "Daylight Blueprint Vellum",
+        "canonical": "#edf4fb",
+        "tonalRamp": ["#081e36", "#1a3c5e", "#315173", "#6082a3", "#9ab8d4", "#d6e5f3", "#edf4fb", "#f6faff"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Architectural Display", "purpose": "Primary blueprint header plate title." },
+      "metric": { "displayName": "Title Block Metric", "purpose": "Tabular KPI numbers inside the telemetry title block." },
+      "title": { "displayName": "Plate Heading", "purpose": "Contact stamps, mechanical plate titles, and BOM values." },
+      "spec-mono": { "displayName": "Technical Spec Mono", "purpose": "Figure codes, enterprise proof strip, and section headers." },
+      "micro-mono": { "displayName": "Drafting Callout Mono", "purpose": "Coordinates, survey dates, dimension labels, and footers." }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "wave-pulse",
+        "value": "3.2s ease-in-out infinite",
+        "purpose": "Subtle opacity breath on Vani's multi-harmonic acoustic waveform."
+      },
+      {
+        "name": "terminal-caret",
+        "value": "1.2s steps(1) infinite",
+        "purpose": "Single blinking cyan cursor inside NeuralTerm's orthographic split pane."
+      }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "390px" },
+      { "name": "github-readme-desktop", "value": "896px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Contact Stamp (anuragh.fyi)",
+      "kind": "button",
+      "refersTo": "contact-stamp-primary",
+      "description": "Corner-bracketed amber blueprint stamp reserved exclusively for the primary portfolio destination.",
+      "html": "<a class=\"ds-stamp-primary\" href=\"https://anuragh.fyi\"><span><strong>anuragh.fyi</strong><small>PORTFOLIO &amp; CASES</small></span><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\" fill=\"none\"><path d=\"M1.5 8.5L8.5 1.5M3.5 1.5H8.5V6.5\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"square\"/></svg></a>",
+      "css": ".ds-stamp-primary { display:inline-flex; align-items:center; justify-content:space-between; width:214px; height:48px; padding:0 15px; background:#422906; color:#f59e0b; border:1px solid #f59e0b; border-radius:0; text-decoration:none; font-family:'DIN Alternate','Avenir Next','Futura',sans-serif; transition:background 0.18s ease; } .ds-stamp-primary strong { display:block; font-size:13px; letter-spacing:0.03em; } .ds-stamp-primary small { display:block; font-family:'SFMono-Regular',Menlo,monospace; font-size:8.8px; opacity:0.9; } .ds-stamp-primary:hover, .ds-stamp-primary:focus-visible { background:#5c3a0a; outline:2px solid #f59e0b; outline-offset:2px; }"
+    },
+    {
+      "name": "Secondary Contact Stamp",
+      "kind": "button",
+      "refersTo": "contact-stamp-secondary",
+      "description": "Chalk-bordered cyanotype navigation stamp for LinkedIn, Email, and Repositories.",
+      "html": "<a class=\"ds-stamp-sec\" href=\"https://www.linkedin.com/in/anur3\"><span><strong>LinkedIn</strong><small>/in/anur3</small></span><svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\" fill=\"none\"><path d=\"M1.5 8.5L8.5 1.5M3.5 1.5H8.5V6.5\" stroke=\"#67e8f9\" stroke-width=\"1.4\" stroke-linecap=\"square\"/></svg></a>",
+      "css": ".ds-stamp-sec { display:inline-flex; align-items:center; justify-content:space-between; width:214px; height:48px; padding:0 15px; background:#0f3154; color:#f2f8ff; border:1px solid #c9e0f5; border-radius:0; text-decoration:none; font-family:'DIN Alternate','Avenir Next','Futura',sans-serif; transition:border-color 0.18s ease, background 0.18s ease; } .ds-stamp-sec strong { display:block; font-size:13px; letter-spacing:0.03em; } .ds-stamp-sec small { display:block; font-family:'SFMono-Regular',Menlo,monospace; font-size:8.8px; color:#8ab2d6; } .ds-stamp-sec:hover, .ds-stamp-sec:focus-visible { background:#143d67; border-color:#67e8f9; outline:2px solid #67e8f9; outline-offset:2px; }"
+    },
+    {
+      "name": "Ruled Telemetry Title Block",
+      "kind": "card",
+      "refersTo": "telemetry-title-block",
+      "description": "Zero-card-border architectural title block displaying live GraphQL KPIs with amber reserved for Peak Output.",
+      "html": "<div class=\"ds-title-block\"><div class=\"ds-tb-head\">ANURAGH RAGIDIMILLI // PORTFOLIO TELEMETRY</div><div class=\"ds-tb-row\"><div><small>CONTRIBUTIONS</small><strong>779</strong><span>67 ACTIVE DAYS</span></div><div><small>LONGEST STREAK</small><strong class=\"cyan\">12D</strong><span>3D ACTIVE NOW</span></div><div><small class=\"amber\">PEAK OUTPUT</small><strong class=\"amber\">103</strong><span class=\"amber\">APR 11 PEAK</span></div></div></div>",
+      "css": ".ds-title-block { width:414px; background:#081d34; border:1.25px solid #c9e0f5; border-radius:0; color:#f2f8ff; font-family:'SFMono-Regular',Menlo,monospace; } .ds-tb-head { background:#0f3154; border-bottom:1px solid #c9e0f5; padding:9px 14px; font-family:'DIN Alternate','Avenir Next',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0.04em; } .ds-tb-row { display:grid; grid-template-columns:repeat(3,1fr); } .ds-tb-row > div { padding:12px 14px; border-right:1px solid #2a5680; } .ds-tb-row > div:last-child { border-right:none; } .ds-tb-row small { display:block; font-size:8px; color:#8ab2d6; } .ds-tb-row strong { display:block; font-family:'DIN Alternate','Avenir Next',sans-serif; font-size:25px; margin:4px 0 2px; } .ds-tb-row span { display:block; font-size:8px; color:#b4d4ee; } .ds-tb-row .cyan { color:#67e8f9; } .ds-tb-row .amber { color:#f59e0b; }"
+    },
+    {
+      "name": "Mechanical App Plate Header",
+      "kind": "custom",
+      "refersTo": "mechanical-plate",
+      "description": "Indexed cyanotype plate header pairing a monospace figure index with geometric title and drafted vector arrow.",
+      "html": "<div class=\"ds-plate-head\"><span class=\"ds-plate-num\">03</span><span class=\"ds-plate-title\">SHORTLY</span><svg width=\"9\" height=\"9\" viewBox=\"0 0 10 10\" fill=\"none\"><path d=\"M1.5 8.5L8.5 1.5M3.5 1.5H8.5V6.5\" stroke=\"#67e8f9\" stroke-width=\"1.4\" stroke-linecap=\"square\"/></svg></div>",
+      "css": ".ds-plate-head { display:flex; align-items:center; width:196px; height:28px; background:#081d34; border:1px solid #c9e0f5; color:#f2f8ff; } .ds-plate-num { display:inline-flex; align-items:center; justify-content:center; width:28px; height:100%; border-right:1px solid #c9e0f5; font-family:'SFMono-Regular',Menlo,monospace; font-size:10.5px; font-weight:700; color:#67e8f9; } .ds-plate-title { flex:1; padding:0 10px; font-family:'DIN Alternate','Avenir Next',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.04em; } .ds-plate-head svg { margin-right:9px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Prussian Cyanotype Plate",
+    "overview": "This design system treats github.com/Anuragh33 as a precision-drafted engineering blueprint sheet rather than a dark-mode SaaS dashboard or a monochrome CLI text profile. Every shipped local-first desktop AI product is rendered as an orthographic input-to-output technical drawing—complete with architectural dimension ticks, leader callouts, double-ruled outer borders, and cardinal midpoint registration marks—while live GitHub telemetry and the engineering bill of materials are inked straight into a ruled title block with zero rounded SaaS stat cards.",
+    "keyCharacteristics": [
+      "Drenched cyanotype ground with a 16px/80px drafting grid and sharp 0px architectural corners throughout.",
+      "Orthographic input-to-output product schematics (waveforms, MacBook notch cutaways, filmstrips, split-pane PTYs, cursor marquees) instead of stock icons or decorative chrome.",
+      "Surgical two-spot amber discipline (anuragh.fyi primary stamp + peak telemetry callouts only).",
+      "Zero fragile third-party stats widgets; live GraphQL metrics regenerate daily via GitHub Actions."
+    ],
+    "rules": [
+      {
+        "name": "The Two-Amber Rule",
+        "body": "Signal amber appears exclusively on the primary anuragh.fyi contact stamp and peak contribution telemetry (PEAK 103 / SURVEY PEAK). Never use amber on secondary badges, arrows, stack labels, or language segments—its rarity is what makes the primary action and peak output readable at a glance.",
+        "section": "colors"
+      },
+      {
+        "name": "The AA Drafting Floor Rule",
+        "body": "Every readable text color in both Dark Cyanotype and Daylight Blueprint Vellum must clear >= 4.5:1 contrast against bg, bay, and bay_deep (verified automatically by scripts/generate_assets.py checks).",
+        "section": "colors"
+      },
+      {
+        "name": "The Data-Only Mono Rule",
+        "body": "Monospace is reserved for figure numbers, coordinates, measurements, terminal strings, dates, and technical stack specs—never used as a blanket decorative costume for primary headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Zero-Glow Rule",
+        "body": "Never add blurred neon halos, gradient text, or soft SaaS shadows. Optical hierarchy comes from line weight, surface value contrast, and architectural framing.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep sharp 0px corners, double-rule outer framing, and the 16px/80px blueprint grid across every new plate.",
+      "Do draw every product's actual directional input-to-output mechanism using orthogonal cyan signal vectors and authored <path> arrows.",
+      "Do verify every dark and light text color passes >= 4.5:1 WCAG AA contrast before committing regenerated SVGs.",
+      "Do regenerate live telemetry through scripts/generate_assets.py so repo counts, streak dates, and language shares never go stale."
+    ],
+    "donts": [
+      "Don't introduce rounded SaaS bento cards, eyebrow pills above headings, gradient text, blurred glow halos, or one-sided colored accent bars.",
+      "Don't spend signal amber (#f59e0b / #8a3c06) anywhere outside the anuragh.fyi primary stamp and peak telemetry callouts.",
+      "Don't use Unicode ↗ or emoji as UI icons inside SVGs, and don't add third-party external stats cards that can break or time out."
+    ]
+  }
+}

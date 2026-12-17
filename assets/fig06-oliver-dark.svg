@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="208" viewBox="0 0 214 208" fill="none" role="img" aria-label="06 OLIVER — STEALTH MEETING HUD">
+  <defs>
+    <pattern id="f6-sm" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#153d66" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="f6-lg" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="url(#f6-sm)"/>
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#1f5387" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <style></style>
+  <rect x="0" y="0" width="214" height="208" fill="#0a2440"/>
+  <rect x="0" y="0" width="214" height="208" fill="url(#f6-sm)"/>
+  <rect x="1" y="1" width="212" height="206" stroke="#c9e0f5" stroke-width="1.25"/>
+  <rect x="5" y="5" width="204" height="198" stroke="#6a95be" stroke-width="0.7"/>
+
+  <!-- Inner ruled plate bay with consistent drafting margin -->
+  <rect x="9" y="9" width="196" height="190" fill="#0f3154" fill-opacity="0.62" stroke="#c9e0f5" stroke-width="1.1"/>
+
+  <!-- Top Ruled Plate Header -->
+  <rect x="9" y="9" width="28" height="26" fill="#081d34" stroke="#c9e0f5" stroke-width="1"/>
+  <text x="23" y="26" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#67e8f9">06</text>
+  <rect x="37" y="9" width="168" height="26" fill="#081d34" stroke="#c9e0f5" stroke-width="1"/>
+  <text x="45" y="26" font-family="'DIN Alternate', 'Avenir Next', 'Futura', 'Bahnschrift', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.4" fill="#f2f8ff">OLIVER</text>
+  <path d="M 191.0 24.7 L 197.2 18.5 M 193.0 18.5 L 197.2 18.5 L 197.2 22.7" fill="none" stroke="#67e8f9" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/>
+
+  <!-- Subtitle Spec Line -->
+  <text x="16" y="51" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" letter-spacing="0.25" fill="#b4d4ee">STEALTH MEETING HUD</text>
+
+  <!-- Orthographic Mechanical Schematic -->
+  
+      <rect x="16" y="64" width="110" height="98" fill="#081d34" stroke="#c9e0f5" stroke-width="1"/>
+      <line x1="16" y1="76" x2="126" y2="76" stroke="#6a95be" stroke-width="0.8"/>
+      <circle cx="24" cy="70" r="2" fill="#67e8f9"/>
+      <circle cx="31" cy="70" r="2" fill="#6a95be"/>
+      <circle cx="38" cy="70" r="2" fill="#6a95be"/>
+      <rect x="23" y="84" width="96" height="50" stroke="#2a5680" stroke-width="0.9"/>
+      <circle cx="51" cy="105" r="8.5" stroke="#6a95be" stroke-width="1"/>
+      <circle cx="91" cy="105" r="8.5" stroke="#6a95be" stroke-width="1"/>
+      <!-- Live audio scrubber -->
+      <line x1="23" y1="149" x2="119" y2="149" stroke="#67e8f9" stroke-width="1.1"/>
+      <line x1="37" y1="145" x2="37" y2="153" stroke="#6a95be" stroke-width="0.9"/>
+      <line x1="59" y1="145" x2="59" y2="153" stroke="#6a95be" stroke-width="0.9"/>
+      <rect x="74" y="144" width="5" height="10" fill="#67e8f9"/>
+      <line x1="99" y1="145" x2="99" y2="153" stroke="#6a95be" stroke-width="0.9"/>
+
+      <!-- Explicit Directional Meeting Stream -> Stealth HUD Signal Vector -->
+      <path d="M 119 106 L 138 106 L 138 87 L 144 87" stroke="#67e8f9" stroke-width="1.3" fill="none"/>
+      <polygon points="146,87 139,83.5 139,90.5" fill="#67e8f9"/>
+
+      <!-- Stealth HUD docked panels (zero unauthorized amber) -->
+      <rect x="146" y="64" width="52" height="46" fill="#081d34" stroke="#67e8f9" stroke-width="1.1"/>
+      <text x="152" y="76" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="6.8" font-weight="700" fill="#67e8f9">HUD</text>
+      <line x1="152" y1="86" x2="190" y2="86" stroke="#b4d4ee" stroke-width="1.6"/>
+      <line x1="152" y1="95" x2="184" y2="95" stroke="#6a95be" stroke-width="1.6"/>
+      <line x1="152" y1="103" x2="176" y2="103" stroke="#6a95be" stroke-width="1.6"/>
+
+      <rect x="146" y="116" width="52" height="46" fill="#081d34" stroke="#6a95be" stroke-width="1" stroke-dasharray="3 2"/>
+      <text x="152" y="129" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="6.8" font-weight="700" fill="#b4d4ee">STEALTH</text>
+      <line x1="152" y1="139" x2="190" y2="139" stroke="#6a95be" stroke-width="1.6"/>
+      <line x1="152" y1="149" x2="180" y2="149" stroke="#2a5680" stroke-width="1.6"/>
+    
+
+  <!-- Bottom Ruled Footer -->
+  <line x1="9" y1="175" x2="205" y2="175" stroke="#2a5680" stroke-width="0.8"/>
+  <text x="16" y="191" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" font-weight="600" fill="#8ab2d6">RUST · MACOS · REAL-TIME AI</text>
+</svg>

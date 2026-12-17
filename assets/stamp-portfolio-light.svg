@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="48" viewBox="0 0 214 48" fill="none" role="img" aria-label="anuragh.fyi">
+  <defs>
+    <pattern id="st-sm" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#d6e5f3" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="st-lg" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="url(#st-sm)"/>
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#b8d0e8" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="214" height="48" fill="#edf4fb"/>
+  <rect x="0" y="0" width="214" height="48" fill="url(#st-sm)"/>
+  <rect x="4" y="4" width="206" height="40" fill="#fef3c7" fill-opacity="0.82" stroke="#8a3c06" stroke-width="1"/>
+  <path d="M 1.5 8.5 L 1.5 1.5 L 8.5 1.5 M 205.5 1.5 L 212.5 1.5 L 212.5 8.5 M 1.5 39.5 L 1.5 46.5 L 8.5 46.5 M 205.5 46.5 L 212.5 46.5 L 212.5 39.5" fill="none" stroke="#8a3c06" stroke-width="1.35"/>
+  <text x="15" y="22.5" font-family="'DIN Alternate', 'Avenir Next', 'Futura', 'Bahnschrift', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.25" fill="#8a3c06">anuragh.fyi</text>
+  <text x="15" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#8a3c06">PORTFOLIO &amp; CASES</text>
+  <path d="M 192.0 27.5 L 199.0 20.5 M 194.0 20.5 L 199.0 20.5 L 199.0 25.5" fill="none" stroke="#8a3c06" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>
