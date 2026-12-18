@@ -1,33 +1,33 @@
 {
-  "updated_at": "Dec 17, 2026",
-  "total_contributions": 780,
-  "total_repos": 69,
+  "updated_at": "Dec 18, 2026",
+  "total_contributions": 781,
+  "total_repos": 56,
   "public_repos": 56,
   "longest_streak": 12,
   "top_langs": [
     {
-      "name": "TypeScript",
-      "pct": 58.0
-    },
-    {
       "name": "JavaScript",
-      "pct": 15.6
+      "pct": 50.1
     },
     {
-      "name": "Python",
-      "pct": 10.5
-    },
-    {
-      "name": "Go",
-      "pct": 6.7
+      "name": "TypeScript",
+      "pct": 23.7
     },
     {
       "name": "Rust",
-      "pct": 6.0
+      "pct": 11.4
     },
     {
       "name": "Swift",
-      "pct": 3.2
+      "pct": 10.2
+    },
+    {
+      "name": "Python",
+      "pct": 4.2
+    },
+    {
+      "name": "Pug",
+      "pct": 0.4
     }
   ],
   "weeks": [
@@ -1983,8 +1983,8 @@
       },
       {
         "date": "2026-12-18",
-        "count": 0,
-        "level": 0
+        "count": 1,
+        "level": 1
       }
     ]
   ]
